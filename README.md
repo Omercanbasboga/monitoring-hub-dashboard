@@ -1,5 +1,7 @@
 # Monitoring Hub Dashboard
 
+> This is the first version of the dashboard. The current one is in [`monitoring-hub/dashboard`](https://github.com/Omercanbasboga/monitoring-hub/tree/main/dashboard) and runs live at https://omercanbasboga.github.io/monitoring-hub/. This repo stays up for the LTTB chart code it was built around.
+
 A React dashboard for the [`monitoring-hub`](https://github.com/Omercanbasboga/monitoring-hub) backend — a
 Spring Boot service that unifies REST/CSV/FTP sensor feeds into one API. This is the frontend counterpart:
 real-time, gap-aware, downsampled time-series charts per source, with cross-source failover pairing.
